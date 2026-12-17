@@ -4,11 +4,11 @@
 
 在达芬奇时间线上生成、校对和更新字幕。需要重做一句对白时，用 I 和 O 框住这句话，点 **生成字幕**。需要处理整条时间线时，清除入点和出点，再点同一个按钮。
 
-**[下载 Windows V1.0 无模型安装包](https://github.com/johnaon354-ship-it/DaVinci--SubFix-Windows/raw/refs/heads/main/SubFix-V1.0-windows.zip)**
+**[下载 SubFix V1.0 Windows 安装包（含一键安装和手动安装）](https://github.com/johnaon354-ship-it/DaVinci--SubFix-Windows/raw/refs/heads/main/SubFix-V1.0-windows.zip)**
 
 [安装插件](#安装插件) · [选择模型](#选择模型) · [试做一段字幕](#试做一段字幕) · [常见问题](#常见问题)
 
-> **这是无模型版。** 仓库包含插件源码、Windows 安装脚本和中文教程。首次使用本地识别时，需要准备运行环境、一个语音识别模型和一个时间戳对齐模型。准备完成后，使用本地 Qwen 生成字幕可以断网运行，无需 API 密钥。
+> **这是无模型版。** 一个压缩包内提供两种安装方式，任选一种即可。首次使用本地识别时，需要准备运行环境、一个语音识别模型和一个时间戳对齐模型。准备完成后，使用本地 Qwen 生成字幕可以断网运行，无需 API 密钥。
 
 ## 工作台能做什么
 
@@ -22,12 +22,20 @@
 
 ## 安装插件
 
-1. 下载 [SubFix-V1.0-windows.zip](https://github.com/johnaon354-ship-it/DaVinci--SubFix-Windows/raw/refs/heads/main/SubFix-V1.0-windows.zip)，完整解压到本地。请保留 `.subfix_support` 文件夹，直接在压缩包里运行会缺少安装文件。
-2. 保存项目并退出达芬奇，双击解压目录中的 `安装SubFix.cmd`。
-3. 安装器会检查 Python 和 FFmpeg。缺少依赖时，安装器会尝试通过 winget 联网安装。若安装失败，请查看解压目录中的 `Windows使用说明.md`。
-4. 重新打开达芬奇，进入项目并打开一条时间线。选择 **工作区 → 脚本 → SubFix → SubFix**，进入字幕工作台。
+1. 保存项目，退出达芬奇。
+2. 下载 [SubFix-V1.0-windows.zip](https://github.com/johnaon354-ship-it/DaVinci--SubFix-Windows/raw/refs/heads/main/SubFix-V1.0-windows.zip)，右键选择 **全部解压**，打开 `SubFix V1.0 Windows` 文件夹。
+3. 选择下表中的一种方式安装。两种方式安装的插件版本相同，都保留已有模型和设置。
 
-用浏览器打开解压目录中的 `使用教程.html`，可查看操作示意图并试用交互式选区示例。
+| 安装方式 | 打开的文件 | 操作 |
+| --- | --- | --- |
+| **一键安装（推荐）** | `01-SubFix V1.0 一键安装（推荐）.exe` | 双击 EXE，点击「一键安装」。看到「SubFix 已安装」后点击「完成」。无需解压 02 开头的 ZIP。 |
+| 手动安装 | `02-SubFix V1.0 手动安装（先解压）.zip` | 将这个 ZIP 再完整解压一次，保留 `.subfix_support` 文件夹，双击解压目录中的 `安装SubFix.cmd`。 |
+
+安装程序会检查 Python 和 FFmpeg。如果缺少依赖，会尝试通过 winget 联网安装。使用一键安装时，若检查失败，可点「查看日志」了解原因。
+
+**打开插件**　启动达芬奇，进入项目并打开时间线，选择 **工作区 → 脚本 → SubFix → SubFix**。
+
+**查看教程**　外层文件夹中的 `00-安装说明（两种方式任选一种）.txt` 提供快速上手说明。如需图文教程，解压 02 开头的手动安装包，用浏览器打开 `使用教程.html`。即使用一键安装，也可以单独查看教程，无需再次安装。
 
 ## 选择模型
 
@@ -72,7 +80,7 @@
 
 **模型已经下载，为什么仍提示未就绪？**
 
-检查是否同时装好一款 ASR 模型和共用的 ForcedAligner，确认已选中要用的 ASR 模型，并检查运行环境。若迁移过安装目录，请核对安装包内 `Windows使用说明.md` 中的数据路径。
+检查是否同时装好一款 ASR 模型和共用的 ForcedAligner，确认已选中要用的 ASR 模型，并检查运行环境。若迁移过安装目录，请核对手动安装包内 `Windows使用说明.md` 中的数据路径。
 
 **识别速度慢或显存不足怎么办？**
 
@@ -90,4 +98,4 @@
 
 感谢原作者 [HooperH](https://github.com/HooperH) 开发 [SubFix](https://github.com/HooperH/SubFix)。本项目是基于 [SubFix v3.5.0](https://github.com/HooperH/SubFix/tree/v3.5.0) 的非官方 Windows 移植版，由 JHao 定制。
 
-工作台显示版本为 **V1.0**。为兼容原有安装和校验流程，安装器内部版本保留为 `3.3.0-windows`。
+工作台显示版本为 **V1.0**。为兼容原有安装和校验流程，安装器内部版本保留为 `3.5.0-windows.8`。
