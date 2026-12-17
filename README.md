@@ -90,4 +90,4 @@
 
 感谢原作者 [HooperH](https://github.com/HooperH) 开发 [SubFix](https://github.com/HooperH/SubFix)。本项目是基于 [SubFix v3.5.0](https://github.com/HooperH/SubFix/tree/v3.5.0) 的非官方 Windows 移植版，由 JHao 定制。
 
-工作台显示版本为 **V1.0**。为兼容原有安装和校验流程，安装器内部版本保留为 `3.5.0-windows.8`。
+工作台显示版本为 **V1.0**。为兼容原有安装和校验流程，安装器内部版本保留为 `3.3.0-windows`。
